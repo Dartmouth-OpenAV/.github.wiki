@@ -57,16 +57,12 @@ A stateless volume control is rendered as two small buttons, a "minus" and a "pl
 ## Stateless Mute
 A stateless mute control is rendered the same way as an active mute (grey with a slash through the speaker icon). It highlights briefly when the user presses but does not reflect the state of the system. This control type should only be used for devices that do not support stateful mute.
 
-<img width="127" alt="mute_active" src="https://github.com/user-attachments/assets/8142d046-3d9e-410a-ad16-a08a4f33ba95" />
-
+<img width="127" alt="mute_active" src="https://github.com/user-attachments/assets/21c75e17-1c21-4a97-8b21-8a0daae5d9fb" />
 
 ## Modal Launcher
 A "modal launcher" button is rendered in the full square format of the toggle button but it does not accept an icon, only a label. It is the only control type that does not trigger a request to the orchestrator. The frontend expects this control type to be configured to point to the id of a modal window (see [Modals](#modals) and Configuration).
 
-<img width="170" alt="modal_launcher" src="https://github.com/user-attachments/assets/44f711b4-09e0-4c98-91c8-b12677577b11" />
-
-
-
+<img width="170" alt="modal_launcher" src="https://github.com/user-attachments/assets/45041561-0cd8-461d-88d8-eb089f0c4eac" />
 
 # Features
 
@@ -76,16 +72,13 @@ Power controls have a few special behaviors which differ depending on whether th
 ### Shutdown confirmation 
 When a power button is toggled off, the frontend will **not** immediately send a request to the orchestrator as with other controls; instead a confirmation modal will appear with a 60 second countdown to allow cancellation before making the call to the orchestrator.
 
-<img width="923" alt="shutdown_confirmation" src="https://github.com/user-attachments/assets/65d18b74-971d-4f50-ba73-6ec3485376b4" />
-
+<img width="923" alt="shutdown_confirmation" src="https://github.com/user-attachments/assets/32ac4af8-0bb3-42f1-b8e7-16415a8e3a89" />
 
 ### Warmup/Cooldown timeout
 For projectors that are sensitive to being powered on/off too quickly, you can configure a timeout period on a power control that will block subsequent presses after a power on/off request. The frontend will display a progress bar while presses are blocked:
 
-<img width="904" alt="timer_warmup" src="https://github.com/user-attachments/assets/2f58f59a-1b3c-48d3-85c8-258f9c59b269" />
-<img width="901" alt="timer_cooldown" src="https://github.com/user-attachments/assets/f5b873e2-3523-4674-8194-a5a6cd3bfa44" />
-
-
+<img width="904" alt="timer_warmup" src="https://github.com/user-attachments/assets/ddae1ba6-b2a8-4c4d-820e-fbda7ccdbe8c" />
+<img width="901" alt="timer_cooldown" src="https://github.com/user-attachments/assets/0d31096b-252c-44f8-8c9e-29915b847b68" />
 
 ## Linked Controls <a name="linked-controls"></a>
 Use the `channel` attribute (see Configuration) and set it to a shared value to use any of these available linked actions:
@@ -93,9 +86,8 @@ Use the `channel` attribute (see Configuration) and set it to a shared value to 
 ### Volume and Mute
 You may configure a volume slider to reflect the state of a mute button, eg. turn gray when mute is activated, which is recommended as a common UX convention. Recommended layout for linked mute and volume controls:
 
-<img width="547" alt="linked_audio_muted" src="https://github.com/user-attachments/assets/9652476d-ee7f-4b8d-a6e3-f12c5e87d4d6" />
-<img width="548" alt="linked_audio_active" src="https://github.com/user-attachments/assets/82609505-ed72-4747-b3a8-1bbb5a90950b" />
-
+<img width="547" alt="linked_audio_muted" src="https://github.com/user-attachments/assets/8b33383b-0ac6-4041-9da5-44ab8b633633" />
+<img width="548" alt="linked_audio_active" src="https://github.com/user-attachments/assets/6dff2cc8-6b09-4672-8737-e8aa42ee6395" />
 
 ### Power, Display Source Radio, and Video Mute
 On "power on", the frontend:
@@ -118,12 +110,11 @@ For an end user to open the modal, you must provide a "modal_launcher" type cont
 
 **Modal launcher example:**
 
-![modal_demo_1](https://github.com/user-attachments/assets/271c1298-628e-48f3-b875-e812c8f9d48c)
+![modal_demo_1](https://github.com/user-attachments/assets/6f432e01-f959-4396-ad1a-36fa9269438d)
 
 **Modal view example:**
 
-![modal_demo_2](https://github.com/user-attachments/assets/87b6513e-acf4-41c4-8a09-9c4548b5bf29)
-
+![modal_demo_2](https://github.com/user-attachments/assets/c4790d7b-b23c-4805-80e4-8ec9278fecaf)
 
 
 # Running a frontend container
