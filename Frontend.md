@@ -4,8 +4,7 @@ End users interact with an OpenAV system through a web app that can run on any c
 The user interface of an OpenAV system is config-driven. The frontend app requests a system config from an Orchestrator and renders the controls defined in the config on the fly (client side).
 
 An interface is made up of "controls" that are grouped into "control sets". In the example GUI below, control sets are marked with a blue dashed outline and controls are outlined and labeled in green.
-
-![frontend_glossary_1](https://github.com/user-attachments/assets/b5d50269-45cc-4c0a-a244-ff2b2a356aeb)
+![frontend_glossary_1](https://github.com/user-attachments/assets/7181f38a-175c-42ee-ad56-94be56819642)
 
 # Available controls
 The OpenAV frontend renders controls based on their type (see Configuration). Note that the microservice call(s) that the control triggers are _not_ based on its type -- they must be configured. In other words, one button of type "power" may call a completely different set of microservice routines on the backend from a different button of type "power" although they both _look_ and behave the same way to the end user. 
@@ -16,33 +15,30 @@ Toggle buttons are controls that can be in one of two states, active (True) or i
 
 **Inactive (False):**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Active (True):**
 
-<img width="170" alt="generic_toggle" src="https://github.com/user-attachments/assets/86f499f8-446f-417b-90fc-b252562bfb1f" />
-<img width="174" alt="generic_toggle_active" src="https://github.com/user-attachments/assets/27e1176e-aee6-447c-b7d4-1be3a1e0bbfb" />
-
+<img width="170" alt="generic_toggle" src="https://github.com/user-attachments/assets/33583a9a-5d34-4b3f-ba76-bdd9a09be66e" />
+<img width="174" alt="generic_toggle_active" src="https://github.com/user-attachments/assets/3af7deaf-5cb5-49ee-aed0-9f0ff41a5643" />
 
 ## Power
 The power type control is based on the generic toggle but with additional special behavior. Power buttons get a default icon and label (a custom label may be configured) and can optionally trigger a warmup/cooldown timer for projectors. Power buttons can also be configured to interact with display source radios and video mute buttons (see [Linked Controls](#linked-controls))
 
-<img width="177" alt="power" src="https://github.com/user-attachments/assets/ca859b70-c58e-4151-a25f-382eaf4df671" />
-<img width="174" alt="power_active" src="https://github.com/user-attachments/assets/ec87a7d4-efe9-48c9-b137-90efa825a766" />
-
+<img width="177" alt="power" src="https://github.com/user-attachments/assets/1616f29e-c447-4584-8aba-2ef831fbc165" />
+<img width="174" alt="power_active" src="https://github.com/user-attachments/assets/9097c783-de51-4597-85cc-c3c7cebb4037" />
 
 ## Radio and Display Source Radio
 Each option in a radio control is styled like a generic toggle button, with two possible states. The display source radio is based on the generic radio type control but allows extra configuration to support linked display source select, power, and video mute buttons (see [Linked Controls](#linked-controls)). You can configure a `default_option` for a radio control, to be used by a linked power button.
 
-<img width="530" alt="display_source_radio_active" src="https://github.com/user-attachments/assets/f0fab153-b2a9-4905-b7fb-d9bcf02ef3ea" /> 
+<img width="530" alt="display_source_radio_active" src="https://github.com/user-attachments/assets/23449507-888b-4aa6-a676-f8a37bcaedd1" />
 
 ## Video Mute
 The video mute control type is based on the generic toggle, with additional special behavior. The video mute button has a default icon and label which both switch depending on state. It can also be configured to interact with power or display_source_radio controls (see [Linked Controls](#linked-controls)).
 
-<img width="170" alt="video_mute" src="https://github.com/user-attachments/assets/54770b9c-8f12-4386-8eb2-bcc45a02fffe" />
-<img width="172" alt="video_mute_active" src="https://github.com/user-attachments/assets/6400fc77-f91c-4e8e-9668-5d895d9e31f1" />
-
+<img width="170" alt="video_mute" src="https://github.com/user-attachments/assets/2c03ab80-fa4d-4c97-a286-1b83f3bb0a42" />
+<img width="172" alt="video_mute_active" src="https://github.com/user-attachments/assets/4ac946fd-2f3b-446b-99f4-d5dcb1a83829" />
 
 ## Volume
 The volume control type is rendered as a horizontal slider. It is stateful and expects a value between 0 and 100. A volume control can be configured to reflect the state of a mute control, so that the slider displays as gray or "inactive" when the channel is muted (see [Linked Controls](#linked-controls)).
 
-<img width="414" alt="volume" src="https://github.com/user-attachments/assets/5d1a7bfd-8cc9-40dc-839c-ef1a72b31459" />
+<img width="414" alt="volume" src="https://github.com/user-attachments/assets/7af6feba-889e-4caf-bc76-b8f7a80143a8" />
 
 ## Mute (audio)
 The mute type control is stateful but not based on the generic_toggle. Mute buttons are rendered smaller, with no label, and with a default icon which switches depending on state. Following common UX convention, the mute button state is reflected differently from a generic toggle: when mute is active (True) the button is grey and when mute is inactive (False) the button is highlighted.
@@ -50,14 +46,13 @@ Mute controls can be configured to be linked to a volume control (see [Linked Co
 
 **Inactive (False):**&nbsp;&nbsp;&nbsp;&nbsp;**Active (True):**
 
-<img width="126" alt="mute" src="https://github.com/user-attachments/assets/57444c1e-c1d8-4c2d-affd-559da306f433" />
-<img width="127" alt="mute_active" src="https://github.com/user-attachments/assets/1c5d0dfe-8195-4997-a71f-da699a80644b" />
-
+<img width="126" alt="mute" src="https://github.com/user-attachments/assets/5abb646a-ca7d-47a3-aae2-79621ec1eb6d" />
+<img width="127" alt="mute_active" src="https://github.com/user-attachments/assets/de7e2011-e880-47c0-b816-c4abbe5162ee" />
 
 ## Stateless Volume
 A stateless volume control is rendered as two small buttons, a "minus" and a "plus", intended to be used like a television remote volume control. The buttons will highlight briefly when the user presses.
 
-<img width="258" alt="stateless_volume" src="https://github.com/user-attachments/assets/4551e3d7-5e80-497b-b8e8-5b9281e331f7" />
+<img width="258" alt="stateless_volume" src="https://github.com/user-attachments/assets/519989af-e530-4dcb-bec2-b4dbfae3cb44" />
 
 ## Stateless Mute
 A stateless mute control is rendered the same way as an active mute (grey with a slash through the speaker icon). It highlights briefly when the user presses but does not reflect the state of the system. This control type should only be used for devices that do not support stateful mute.
