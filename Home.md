@@ -7,7 +7,7 @@ Taking an IT-driven approach to AV, OpenAV uses JSON configuration files to mana
 Below is a brief overview of the OpenAV system. For more details, visit the dedicated wiki pages in the sidebar.
 
 # Architecture
-![OpenAV Architecture Image](https://github.com/user-attachments/assets/d59d9308-8880-4cb1-a36c-232a9779f3da)
+![OpenAV Architecture Image](https://github.com/user-attachments/assets/c3588507-00ff-4ee2-b6e1-6255d0432b6f)
 
 # Core Components
 ### Orchestrator
