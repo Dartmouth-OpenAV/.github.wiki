@@ -1,9 +1,7 @@
 # Overview
 OpenAV uses a web based architecture. All devices in an OpenAV system communicate via HTTP to an Orchestrator which acts as a server. The user interface is a web app which also communicates via HTTP and JSON to an Orchestrator. At Dartmouth we host our OpenAV stack on Raspberry Pis, but any of the components can be hosted on any platform.
 
-<img width="786" alt="architecture_overview" src="https://github.com/user-attachments/assets/e6439b4d-b541-4161-9866-c2479235e127" />
-
-
+<img width="804" alt="architecture_overview" src="https://github.com/user-attachments/assets/8900e659-ac30-4d38-9347-f136b3abb842" />
 
 # Core Components
 ## Microservices
