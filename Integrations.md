@@ -16,4 +16,4 @@ We use Airtable to manage lists of devices, rooms, courses, and the recording sc
 
 We display room schedules on tablets placed outside each room, pulling data from our room reservation systems. Currently, we support integration with both EMS and Outlook calendars. We can also use data from the room's orchestrator to know whether the room is being recorded or in a Zoom meeting and display that on the tablet to inform anyone entering the room.
 
-![Room Schedule Display Example](https://github.com/user-attachments/assets/d5de0387-f029-4a90-93db-b0663f51c3dc)
+![Room Schedule Display Example](https://github.com/user-attachments/assets/8939923b-cc52-4b92-aab1-8b15fa54ea44)
