@@ -2,7 +2,7 @@ OpenAV is an audiovisual control system developed at [Dartmouth College](https:/
 
 As of March 2025, Dartmouth has about 165 production systems using OpenAV, and we are actively seeking collaborators at other institutions.
 
-Taking an IT-driven approach to AV, OpenAV uses JSON configuration files to manage system setups. Each component is a Docker image, and they talk to each other via REST APIs. Control GUI uses standard HTML, CSS, and JavaScript. Whenever possible, we utilize Ethernet for device control and power (PoE). The project also includes a web-based dashboard for system monitoring.
+Taking an IT-driven approach to AV, OpenAV uses JSON configuration files to manage system setups. Each component is a Docker image, and they talk to each other via REST APIs. The control GUI uses standard HTML, CSS, and JavaScript. Whenever possible, we utilize Ethernet for device control and power (PoE). The project also includes a web-based dashboard for system monitoring.
 
 Below is a brief overview of the OpenAV system. For more details, visit the dedicated wiki pages in the sidebar.
 
@@ -51,8 +51,8 @@ We have features that aren't really part of OpenAV controls, but are deeply inte
 * Display room reservation information along with "Recording" and "In Zoom" indicators on a tablet outside of a room.
 
 ### Class recording
-* Use an RTSP video streaming device and RTSP-capable cameras for a recording server to capture video streams and send them for multi-stream viewing on Panopto
-* Uses our access to the room reservation information to automatically start and stop class recordings and know where to put the recordings in Panopto/Canvas
+* Use an RTSP video streaming device and RTSP-capable cameras for a recording server to capture video streams and send them for multi-stream viewing on Panopto.
+* Uses our access to the room reservation information to automatically start and stop class recordings and know where to put the recordings in Panopto/Canvas.
 
 # Collaborate
 If you would like to test, adopt, or contribute to OpenAV, please reach out to us at openav@thayer.dartmouth.edu. We're happy to answer any questions you may have and are looking for more collaborators to help expand OpenAV. For a quick test instance that you can run on your laptop, check out our quickstart.sh file in our front page README.
