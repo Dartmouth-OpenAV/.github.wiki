@@ -119,3 +119,42 @@ For an end user to open the modal, you must provide a "modal_launcher" type cont
 
 # Running a frontend container
 See [frontend-web](https://github.com/Dartmouth-OpenAV/frontend-web)
+
+
+# Creating Your Own Custom Modules
+
+Custom modules follow this pattern:
+
+```javascript
+// Import dependencies
+import { registerStateChangeEvent } from "../../js/utilities.js";
+import { globals } from "../../js/globals.js";
+
+function initializeMyModule() {
+  // Query for elements with your custom hooks
+  document.querySelectorAll("[data-my-custom-hook]").forEach((element) => {
+    // Attach event listeners
+    element.addEventListener("click", handleClick);
+    
+    // Register for state change events
+    registerStateChangeEvent(
+      "my_event",
+      element,
+      [targetElement],
+      callbackFunction
+    );
+  });
+}
+
+// Listen for UI ready event
+window.addEventListener("ui_ready", initializeMyModule);
+```
+
+**Best Practices:**
+
+1. **Use module_hooks for discovery**: Query for your custom data attributes rather than assuming specific DOM structure
+2. **Listen to state change events**: Use `registerStateChangeEvent` to coordinate behavior with other controls
+3. **Avoid hardcoded selectors**: Use channel IDs and data attributes to find linked controls
+4. **Clean up listeners**: Remove event listeners when modals close or states change
+5. **Check globals state**: Use `globals.getState()` to access current device state
+6. **Use caution with timing**: Add small delays (`sleep()`) when coordinating rapid state changes if needed
